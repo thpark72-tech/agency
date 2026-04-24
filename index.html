@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2025 대한민국 디지털 마케팅 예산 TOP 100 브랜드</title>
+    <meta name="description" content="2025년 기준 대한민국 기업 및 브랜드의 디지털 마케팅/캠페인 예산 집행 규모 순위 TOP 100">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Pretendard:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="glow-bg"></div>
+    <div class="particles" id="particles"></div>
+    
+    <div class="container">
+        <header class="header">
+            <div class="logo">
+                <span class="logo-icon"></span>
+                <h1>AD<span class="text-gradient">SPEND</span> 2025</h1>
+            </div>
+            <p class="subtitle">대한민국 기업/브랜드 디지털 마케팅 예산 TOP 100</p>
+            
+            <div class="controls">
+                <div class="search-box">
+                    <input type="text" id="searchInput" placeholder="브랜드, 기업명 검색...">
+                    <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                    </svg>
+                </div>
+                <div class="filter-box">
+                    <select id="industryFilter">
+                        <option value="all">전체 산업군</option>
+                        <option value="tech">IT/테크</option>
+                        <option value="automotive">자동차</option>
+                        <option value="finance">금융</option>
+                        <option value="retail">유통/커머스</option>
+                        <option value="fmcg">소비재/식음료</option>
+                        <option value="entertainment">게임/엔터</option>
+                        <option value="fashion">패션/뷰티</option>
+                        <option value="other">기타</option>
+                    </select>
+                </div>
+            </div>
+        </header>
+
+        <main>
+            <div class="stats-overview">
+                <div class="stat-card">
+                    <h3>TOP 100 총 디지털 예산 (추정)</h3>
+                    <p class="stat-value text-gradient" id="totalBudget">--</p>
+                </div>
+                <div class="stat-card">
+                    <h3>평균 디지털 매체 비중</h3>
+                    <p class="stat-value">64.5%</p>
+                </div>
+                <div class="stat-card">
+                    <h3>성장 주도 산업군</h3>
+                    <p class="stat-value" style="color: #00f2fe;">IT/테크 & 게임</p>
+                </div>
+            </div>
+
+            <div class="table-container">
+                <div class="table-header">
+                    <div class="col-rank">순위</div>
+                    <div class="col-brand">기업/브랜드</div>
+                    <div class="col-industry">산업군</div>
+                    <div class="col-budget">디지털 예산 (25년)</div>
+                    <div class="col-share">총 예산 대비 비중</div>
+                    <div class="col-trend">YoY 성장률</div>
+                </div>
+                <div class="table-body" id="rankingTable">
+                    <!-- Data will be populated by JS -->
+                </div>
+            </div>
+        </main>
+        
+        <footer>
+            <p>&copy; 2025 ADSPEND Analytics Korea. 본 데이터는 2025년 시장 예측 시뮬레이션 모델을 기반으로 작성되었습니다.</p>
+        </footer>
+    </div>
+    
+    <script src="app.js"></script>
+</body>
+</html>
